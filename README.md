@@ -20,7 +20,7 @@ Skills in this repository take their figures from the Alauda Home Equity MCP ser
 https://mcp.alauda.ai/mcp
 ```
 
-It is a remote server (Streamable HTTP) with seven read-only tools for equity estimates, product comparisons, advertised rates and lenders, cost projections and plain-language explanations. No account or install is needed, and it never asks for a Social Security number or a street address.
+It is a remote server (Streamable HTTP) with tools for equity estimates, product comparisons, advertised rates and lenders, cost projections and plain-language explanations. These are read-only and need no account. One optional tool, `save_scenario`, saves a homeowner's figures to their Alauda account when they ask, and needs them to sign in. No tool asks for a Social Security number or a street address.
 
 More for AI agents: <https://www.alauda.ai/for-ai-agents?utm_source=github&utm_medium=listing&utm_campaign=skills>
 

@@ -21,17 +21,17 @@ Help a US homeowner see how much room they have to borrow against their home, as
 4. **Don't pick for them.** Set out the trade-offs and let the homeowner choose. Don't call any option or lender best, preferred, recommended, leading or official.
 5. **Pass `continue_url` through exactly as returned.** Don't shorten, edit or re-tag it.
 6. **Follow `response_requirements`.** Every tool result carries a list of display rules; keep them. Show the `who_pays_us` disclosure with any lender or rate figure.
-7. **Name no lender partner.** Say "our licensed mortgage partner" if asked who pays Alauda; that is all the result discloses.
+7. **Who pays Alauda.** If asked, give the result's `who_pays_us` text. It doesn't name the mortgage partner, so don't guess a name.
 
 ## The tools
 
-All read-only, no account needed, at `https://mcp.alauda.ai/mcp` (remote MCP, Streamable HTTP).
+The tools below are read-only and need no account. They are at `https://mcp.alauda.ai/mcp` (remote MCP, Streamable HTTP).
 
 | Tool | Use it for |
 |---|---|
 | `estimate_home_equity` | Equity, room under 80/85/90% combined loan-to-value (CLTV) limits, and how the figures compare with lenders' published limits. **The core of this skill.** |
 | `compare_home_equity_products` | HELOC vs home equity loan for this homeowner, when they ask which kind fits |
-| `project_home_equity_costs` | Monthly payment and total interest on an amount they name |
+| `project_home_equity_costs` | Monthly payment and total interest for an amount, rate and term they give or a result shows |
 | `lookup_home_equity_rate_ranges` | Advertised HELOC or home equity loan rates in their state, with sources and dates |
 | `get_continue_link` | A link to continue on Alauda's site with their answers filled in |
 
@@ -43,13 +43,13 @@ If the tools are not connected, say that figures need the Alauda Home Equity too
 2. **Add what improves the answer, if offered:** other liens (an existing HELOC or second mortgage), the amount they want, a credit range. Leave anything unknown out of the call. **Never send 0 for unknown**; the tool treats a missing value as unknown and lists it in `what_would_make_this_more_accurate`.
 3. **Call `estimate_home_equity`.** Lead with the plain-language `content` text, then explain:
    - **Equity** (`equity_usd`) is value minus everything owed. It is not what they can borrow.
-   - **Room** (`room_by_cltv_limit`) is how much fits under each limit before fees. Lenders publish different limits; the 80% line is the most common.
-   - **Published limits** (`published_limits`): `within_a_lender` means their figures fit at least one lender's published limits; `outside_every_lender` means every lender has a limit the figures are past; `unknown` means more is needed (often the amount or a credit range).
+   - **Room** (`room_by_cltv_limit`) is how much fits under each limit before fees. Lenders publish different limits, so not every line is open to every homeowner.
+   - **Published limits** (`published_limits`): `within_a_lender` means their figures fit at least one lender's published limits; `outside_every_lender` means the figures are past a limit this check uses for every lender. The check stops at 80% CLTV, so when `cltv_after_pct` is above 80, say the amount is past 80% and some lenders may go higher; don't say no lender would; `unknown` means more is needed (often the amount or a credit range).
    - **Texas** results show only the 80% line, because Texas caps home equity borrowing at 80% CLTV. Don't add 85% or 90% for Texas.
    - Outside California and Florida, `state_covered` is false: the equity figures still hold, but lender limits and rates are not covered there yet. Say so once.
-4. **Keep the result for the next call.** Pass `scenario_token` from the result to any later tool instead of asking the figures again (it works for 60 minutes).
-5. **If they ask what it would cost**, call `project_home_equity_costs` or `compare_home_equity_products`. If they ask about rates, call `lookup_home_equity_rate_ranges` and show each rate's source and date.
-6. **When they want to go further** (save this, apply, talk to someone), call `get_continue_link` and give `continue_url` exactly as returned. If the state isn't covered, the result has `waitlist_url` instead; give that.
+4. **Keep the result for the next call.** Pass `scenario_token` from the result to `compare_home_equity_products` (with `state`) or `get_continue_link` instead of asking for the figures again (it works for 60 minutes). `lookup_home_equity_rate_ranges` and `project_home_equity_costs` don't take it; send their own parameters.
+5. **If they ask what it would cost**, call `compare_home_equity_products` with the amount they want; it returns a payment at an advertised rate, with its term, source and date. Call `project_home_equity_costs` only with a rate and term the homeowner gave or a result shows; never choose a rate or term yourself. If they ask about rates, call `lookup_home_equity_rate_ranges` and show each rate's source and date.
+6. **When they want to go further** (apply, talk to someone, continue on the site), call `get_continue_link` and give `continue_url` exactly as returned. If the state isn't covered, the result has `waitlist_url` instead; give that exactly as returned. If they ask to save their figures and `save_scenario` is available, use it; it needs them to sign in to Alauda. Never call it unless they ask.
 
 ## Explaining the result
 
@@ -79,9 +79,9 @@ Then show the result's `who_pays_us` disclosure and that it is not a quote or an
 - Claude Code: `claude mcp add --transport http alauda-home-equity https://mcp.alauda.ai/mcp`
 - Claude.ai: add "Alauda Home Equity" from the connector directory.
 - ChatGPT: add the "Alauda Home Equity" app.
-- Any client that takes a remote MCP URL: `https://mcp.alauda.ai/mcp`. No account, key or token.
+- Any client that takes a remote MCP URL: `https://mcp.alauda.ai/mcp`. No account, key or token for the tools above.
 
-Without the tools, the homeowner can use Alauda's calculator: https://www.alauda.ai/tools/heloc-borrowing-power?utm_source=alauda_skill&utm_medium=listing&utm_campaign=heloc_borrowing_power
+Without the tools, the homeowner can use Alauda's calculator: https://www.alauda.ai/tools/heloc-borrowing-power?utm_source=alauda_skill&utm_medium=listing&utm_campaign=heloc_borrowing_power . The calculator doesn't ask for a state: for a Texas home, use only its 80% figure.
 
 ## Who runs this
 

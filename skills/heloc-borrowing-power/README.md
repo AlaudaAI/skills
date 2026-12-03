@@ -2,7 +2,7 @@
 
 An [Agent Skill](https://agentskills.io) that helps an AI assistant answer "how much could I borrow against my home?" for US homeowners.
 
-It asks only for a state, a rough home value and the mortgage balance, then uses the [Alauda Home Equity](https://www.alauda.ai/for-ai-agents?utm_source=github&utm_medium=listing&utm_campaign=heloc_borrowing_power) tools to show:
+It starts with just a state, a rough home value and the mortgage balance, then uses the [Alauda Home Equity](https://www.alauda.ai/for-ai-agents?utm_source=github&utm_medium=listing&utm_campaign=heloc_borrowing_power) tools to show:
 
 - the homeowner's equity;
 - the room under common 80%, 85% and 90% combined loan-to-value limits, before fees;
@@ -19,7 +19,7 @@ Any assistant that reads Agent Skills (Claude Code, Codex, Cursor, Gemini CLI an
 npx skills add AlaudaAI/skills
 ```
 
-Then connect the server the skill uses (remote, no account or key):
+Then connect the server the skill uses (remote; no account or key for the tools this skill needs):
 
 ```
 https://mcp.alauda.ai/mcp
@@ -44,4 +44,4 @@ Claude.ai and ChatGPT: add "Alauda Home Equity" from the connector directory or 
 
 Alauda AI, Inc. runs the tools and they are free for homeowners. When a homeowner applies through Alauda's licensed mortgage partner, the lender pays that partner and the partner pays Alauda. That never changes any figure. Results are estimates, not quotes, offers or approvals; only a lender can quote terms.
 
-Without an assistant, try the web calculator: <https://www.alauda.ai/tools/heloc-borrowing-power?utm_source=github&utm_medium=listing&utm_campaign=heloc_borrowing_power>
+Without an assistant, try the web calculator: <https://www.alauda.ai/tools/heloc-borrowing-power?utm_source=github&utm_medium=listing&utm_campaign=heloc_borrowing_power>. The calculator doesn't ask for a state: for a Texas home, use only its 80% figure.
