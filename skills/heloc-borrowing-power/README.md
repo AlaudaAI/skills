@@ -29,6 +29,8 @@ Claude Code: `claude mcp add --transport http alauda-home-equity https://mcp.ala
 
 Claude.ai and ChatGPT: add "Alauda Home Equity" from the connector directory or app directory.
 
+Gemini app: see [Use it in Gemini](../../README.md#use-it-in-gemini).
+
 ## Try it
 
 - "How much could I take out of my house? It's in California, worth about $900,000, and I owe $420,000."

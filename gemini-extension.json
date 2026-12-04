@@ -1,0 +1,11 @@
+{
+  "name": "alauda-home-equity",
+  "version": "0.1.1",
+  "description": "How much a US homeowner could borrow against their home: equity, HELOC and home equity loan options, and dated lender rates for California and Florida, from Alauda's tools.",
+  "mcpServers": {
+    "alauda-home-equity": {
+      "type": "http",
+      "url": "https://mcp.alauda.ai/mcp"
+    }
+  }
+}
