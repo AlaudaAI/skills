@@ -1,0 +1,21 @@
+name: Release
+
+# Push a tag like v0.1.1 to publish the skill zips. The tag must match gemini-extension.json, which is what Gemini CLI
+# compares to decide whether there is an update.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test "$GITHUB_REF_NAME" = "v$(jq -r .version gemini-extension.json)"
+      - run: scripts/package.sh
+      - run: gh release create "$GITHUB_REF_NAME" dist/*.zip dist/SHA256SUMS.txt --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -6,7 +6,7 @@ metadata:
   homepage: https://www.alauda.ai/tools/heloc-borrowing-power
   mcp-server: https://mcp.alauda.ai/mcp
   license: MIT
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # HELOC borrowing power
@@ -79,6 +79,7 @@ Then show the result's `who_pays_us` disclosure and that it is not a quote or an
 - Claude Code: `claude mcp add --transport http alauda-home-equity https://mcp.alauda.ai/mcp`
 - Claude.ai: add "Alauda Home Equity" from the connector directory.
 - ChatGPT: add the "Alauda Home Equity" app.
+- Gemini app: at gemini.google.com, open Settings, then Connected Apps, and add `https://mcp.alauda.ai/mcp` under Custom apps. It needs a personal Google account, and Gemini asks the homeowner to sign in to Alauda when they add it. Then they type @ and pick the app.
 - Any client that takes a remote MCP URL: `https://mcp.alauda.ai/mcp`. No account, key or token for the tools above.
 
 Without the tools, the homeowner can use Alauda's calculator: https://www.alauda.ai/tools/heloc-borrowing-power?utm_source=alauda_skill&utm_medium=listing&utm_campaign=heloc_borrowing_power . The calculator doesn't ask for a state: for a Texas home, use only its 80% figure.
