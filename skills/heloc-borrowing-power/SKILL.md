@@ -6,7 +6,7 @@ metadata:
   homepage: https://www.alauda.ai/tools/heloc-borrowing-power
   mcp-server: https://mcp.alauda.ai/mcp
   license: MIT
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # HELOC borrowing power
@@ -21,7 +21,7 @@ Help a US homeowner see how much room they have to borrow against their home, as
 4. **Don't pick for them.** Set out the trade-offs and let the homeowner choose. Don't call any option or lender best, preferred, recommended, leading or official.
 5. **Pass `continue_url` through exactly as returned.** Don't shorten, edit or re-tag it.
 6. **Follow `response_requirements`.** Every tool result carries a list of display rules; keep them. Show the `who_pays_us` disclosure with any lender or rate figure.
-7. **Who pays Alauda.** If asked, give the result's `who_pays_us` text. It doesn't name the mortgage partner, so don't guess a name.
+7. **Who pays Alauda, and who handles an application.** If asked, give the result's `who_pays_us` text. The licensed mortgage partner that handles an application is named under "Who runs this" below; name it from there, never another company.
 
 ## The tools
 
@@ -85,6 +85,10 @@ Without the tools, the homeowner can use Alauda's calculator: https://www.alauda
 
 ## Who runs this
 
-Alauda AI, Inc. runs these tools; they are free for homeowners. When a homeowner applies through Alauda's licensed mortgage partner, the lender pays that partner and the partner pays Alauda. That never changes any figure or the order of any result. Alauda is not a lender and does not make credit decisions.
+Alauda AI, Inc. runs these tools; they are free for homeowners. Alauda is not a lender or a mortgage broker: the tools return estimates and published rates, take no application and make no credit decision.
+
+The licensed act, taking and arranging a loan application, is done only if the homeowner continues on Alauda's site and applies. It is handled by Alauda's licensed mortgage partner, **Click Mortgage, a division of Golden Bear Capital, Inc. (NMLS #284021)**, serving the United States. In California it is licensed by the Department of Financial Protection and Innovation (California Financing Law license 603H185); in Florida by the Office of Financial Regulation (mortgage lender license MLD2269). Its licences: [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/284021) and <https://www.clickmortgage.com/licensing>. The lender makes the credit decision.
+
+When a homeowner applies through Click Mortgage, the lender pays Click Mortgage and Click Mortgage pays Alauda. That never changes any figure or the order of any result.
 
 This skill gives general information, not financial, legal or tax advice. See [references/limits.md](references/limits.md) for how the figures are calculated and what they leave out.

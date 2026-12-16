@@ -34,6 +34,12 @@ It is a remote server (Streamable HTTP) with tools for equity estimates, product
 
 More for AI agents: <https://www.alauda.ai/for-ai-agents?utm_source=github&utm_medium=listing&utm_campaign=skills>
 
+## Who does what
+
+Alauda AI, Inc. makes these skills and the server they call. Alauda is not a lender or a mortgage broker: the tools return estimates and published rates, take no application and make no credit decision.
+
+A loan application is taken only if a homeowner continues on Alauda's site and applies. It is handled by Alauda's licensed mortgage partner, **Click Mortgage, a division of Golden Bear Capital, Inc. (NMLS #284021)**, serving the United States: licensed in California by the Department of Financial Protection and Innovation (California Financing Law license 603H185) and in Florida by the Office of Financial Regulation (mortgage lender license MLD2269). Licences: [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/284021), <https://www.clickmortgage.com/licensing>. The lender makes the credit decision. When a homeowner applies through Click Mortgage, the lender pays Click Mortgage and Click Mortgage pays Alauda; that never changes any figure or the order of any result.
+
 ## Contributing
 
 Open a pull request with one folder per skill. A skill here must:
