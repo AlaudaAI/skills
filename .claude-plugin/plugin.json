@@ -9,7 +9,18 @@
   },
   "homepage": "https://www.alauda.ai/for-ai-agents",
   "repository": "https://github.com/AlaudaAI/skills",
-  "license": "MIT",
+  "documentationUrl": "https://www.alauda.ai/for-ai-agents",
+  "supportUrl": "mailto:info@alauda.ai",
   "privacyPolicyUrl": "https://www.alauda.ai/privacy",
+  "termsOfServiceUrl": "https://www.alauda.ai/terms",
+  "license": "MIT",
+  "keywords": [
+    "heloc",
+    "home equity",
+    "home equity loan",
+    "mortgage",
+    "personal finance",
+    "real estate"
+  ],
   "icon": ".claude-plugin/icon.png"
 }
