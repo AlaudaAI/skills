@@ -1,0 +1,15 @@
+{
+  "name": "alauda",
+  "owner": {
+    "name": "Alauda AI, Inc.",
+    "url": "https://www.alauda.ai"
+  },
+  "description": "Alauda's plugins for US homeowners weighing home equity.",
+  "plugins": [
+    {
+      "name": "alauda-home-equity",
+      "source": "./",
+      "description": "Skills for US homeowners weighing whether and how to borrow against their home, with figures from the Alauda Home Equity tools: equity, borrowing room under lenders' combined loan-to-value limits, rates and lenders."
+    }
+  ]
+}

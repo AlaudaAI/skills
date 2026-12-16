@@ -12,6 +12,16 @@ Each skill lives in its own folder with a `SKILL.md` and works with any assistan
 
 Install all of them with `npx skills add AlaudaAI/skills`.
 
+### As a Claude plugin
+
+This repository is also a Claude plugin, `alauda-home-equity`: the skills above plus the Alauda Home Equity server below. In Claude Code:
+
+```
+/plugin install alauda-home-equity --marketplace AlaudaAI/skills
+```
+
+On claude.ai and the Claude apps, the plugin's skills load on install, and the server is listed under Connectors on the plugin's page, where you connect it.
+
 ## The server the skills use
 
 Skills in this repository take their figures from the Alauda Home Equity MCP server:

@@ -1,0 +1,15 @@
+{
+  "name": "alauda-home-equity",
+  "displayName": "Alauda Home Equity",
+  "version": "0.1.0",
+  "description": "Skills for US homeowners weighing whether and how to borrow against their home, with figures from the Alauda Home Equity tools: equity, borrowing room under lenders' combined loan-to-value limits, rates and lenders.",
+  "author": {
+    "name": "Alauda AI, Inc.",
+    "url": "https://www.alauda.ai"
+  },
+  "homepage": "https://www.alauda.ai/for-ai-agents",
+  "repository": "https://github.com/AlaudaAI/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.alauda.ai/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

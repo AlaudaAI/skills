@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alauda-home-equity": {
+      "type": "http",
+      "url": "https://mcp.alauda.ai/mcp"
+    }
+  }
+}
