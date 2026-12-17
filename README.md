@@ -2,7 +2,7 @@
 
 [Agent Skills](https://agentskills.io) from [Alauda](https://www.alauda.ai/?utm_source=github&utm_medium=listing&utm_campaign=skills) for US homeowners weighing whether and how to borrow against their home.
 
-Each skill lives in its own folder with a `SKILL.md` and works with any assistant that reads Agent Skills (Claude, Claude Code, Codex, Cursor, Gemini and others).
+Each skill lives in its own folder with a `SKILL.md` and works with any assistant that reads Agent Skills (Claude, Codex, Cursor, Gemini and others).
 
 ## Skills
 
@@ -10,17 +10,9 @@ Each skill lives in its own folder with a `SKILL.md` and works with any assistan
 |---|---|
 | [heloc-borrowing-power](skills/heloc-borrowing-power) | How much a homeowner could borrow against their home: equity, room under 80/85/90% combined loan-to-value limits, and a check against lenders' published limits |
 
-Install all of them with `npx skills add AlaudaAI/skills`.
-
 ### As a Claude plugin
 
-This repository is also a Claude plugin, `alauda-home-equity`: the skills above plus the Alauda Home Equity server below. In Claude Code:
-
-```
-/plugin install alauda-home-equity --marketplace AlaudaAI/skills
-```
-
-On claude.ai and the Claude apps, the plugin's skills load on install, and the server is listed under Connectors on the plugin's page, where you connect it.
+This repository is also a Claude plugin, Alauda Home Equity: the skills above plus the Alauda Home Equity server below. Add it from the plugin directory in Claude. Its skills load when it is added, and the server is listed under Connectors on the plugin's page, where you connect it.
 
 ## The server the skills use
 
