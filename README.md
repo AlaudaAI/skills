@@ -12,15 +12,11 @@ Each skill lives in its own folder with a `SKILL.md` and works with any assistan
 
 ### As a Claude plugin
 
-This repository is also a Claude plugin, Alauda Home Equity: the skills above plus the Alauda Home Equity server below. Add it from the plugin directory in Claude. Its skills load when it is added, and the server is listed under Connectors on the plugin's page, where you connect it.
+This repository is also a Claude plugin, Alauda Home Equity: the skills above plus the Alauda Home Equity server below. In Claude, its skills load when the plugin is added, and the server is listed under Connectors on the plugin's page.
 
 ## The server the skills use
 
-Skills in this repository take their figures from the Alauda Home Equity MCP server:
-
-```
-https://mcp.alauda.ai/mcp
-```
+Skills in this repository take their figures from the Alauda Home Equity MCP server at <https://mcp.alauda.ai/mcp>.
 
 It is a remote server (Streamable HTTP) with tools for equity estimates, product comparisons, advertised rates and lenders, cost projections and plain-language explanations. These are read-only and need no account. One optional tool, `save_scenario`, saves a homeowner's figures to their Alauda account when they ask, and needs them to sign in. No tool asks for a Social Security number or a street address.
 
