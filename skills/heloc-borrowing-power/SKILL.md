@@ -6,7 +6,7 @@ metadata:
   homepage: https://www.alauda.ai/tools/heloc-borrowing-power
   mcp-server: https://mcp.alauda.ai/mcp
   license: MIT
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # HELOC borrowing power
