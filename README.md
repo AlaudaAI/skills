@@ -10,10 +10,6 @@ Each skill lives in its own folder with a `SKILL.md` and works with any assistan
 |---|---|
 | [heloc-borrowing-power](skills/heloc-borrowing-power) | How much a homeowner could borrow against their home: equity, room under 80/85/90% combined loan-to-value limits, and a check against lenders' published limits |
 
-### As a Claude plugin
-
-This repository is also a Claude plugin, Alauda Home Equity: the skills above plus the Alauda Home Equity server below. In Claude, its skills load when the plugin is added, and the server is listed under Connectors on the plugin's page.
-
 ## The server the skills use
 
 Skills in this repository take their figures from the Alauda Home Equity MCP server at <https://mcp.alauda.ai/mcp>.
