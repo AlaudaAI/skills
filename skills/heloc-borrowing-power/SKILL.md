@@ -6,7 +6,7 @@ metadata:
   homepage: https://www.alauda.ai/tools/heloc-borrowing-power
   mcp-server: https://mcp.alauda.ai/mcp
   license: MIT
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # HELOC borrowing power
@@ -76,10 +76,9 @@ Then show the result's `who_pays_us` disclosure and that it is not a quote or an
 
 ## Connecting the tools
 
-- Claude Code: `claude mcp add --transport http alauda-home-equity https://mcp.alauda.ai/mcp`
-- Claude.ai: add "Alauda Home Equity" from the connector directory.
+- Claude: add "Alauda Home Equity" from the connector directory, or the Alauda Home Equity plugin, which adds this skill and the server together.
 - ChatGPT: add the "Alauda Home Equity" app.
-- Any client that takes a remote MCP URL: `https://mcp.alauda.ai/mcp`. No account, key or token for the tools above.
+- Any client that takes a remote MCP URL: `https://mcp.alauda.ai/mcp`. The tools above take no account.
 
 Without the tools, the homeowner can use Alauda's calculator: https://www.alauda.ai/tools/heloc-borrowing-power?utm_source=alauda_skill&utm_medium=listing&utm_campaign=heloc_borrowing_power . The calculator doesn't ask for a state: for a Texas home, use only its 80% figure.
 

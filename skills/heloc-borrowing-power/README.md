@@ -11,23 +11,11 @@ It starts with just a state, a rough home value and the mortgage balance, then u
 
 The assistant never does the arithmetic itself: every figure comes from the tool result. The skill never asks for a Social Security number or a street address.
 
-## Install
+## Setup
 
-Any assistant that reads Agent Skills (Claude Code, Codex, Cursor, Gemini CLI and others):
+Add this folder to any assistant that reads Agent Skills (Claude, Codex, Cursor, Gemini and others). Then connect the server the skill uses, a remote MCP server at <https://mcp.alauda.ai/mcp>. The tools this skill needs take no account.
 
-```
-npx skills add AlaudaAI/skills
-```
-
-Then connect the server the skill uses (remote; no account or key for the tools this skill needs):
-
-```
-https://mcp.alauda.ai/mcp
-```
-
-Claude Code: `claude mcp add --transport http alauda-home-equity https://mcp.alauda.ai/mcp`
-
-Claude.ai and ChatGPT: add "Alauda Home Equity" from the connector directory or app directory.
+In Claude and ChatGPT, the server is "Alauda Home Equity" in the connector or app directory. In Claude, the Alauda Home Equity plugin adds this skill and the server together.
 
 ## Try it
 
